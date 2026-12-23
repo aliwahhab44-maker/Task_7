@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 16px;
+    background: #f3f6f8;
+    color: #1f2d3a;
+}
+
+h1 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 4px solid #0096b4;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #dbe3e8;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+button {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #0096b4;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+}
+
+button.secondary {
+    background: #6b7b88;
+}
+
+button.del {
+    background: #c0392b;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+}
+
+#status {
+    margin: 12px 0;
+    color: #6b7b88;
+}
+
+#status.error {
+    color: #c0392b;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+    background: #fff;
+    border-left: 4px solid #0096b4;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+li h3 {
+    margin: 0 0 2px;
+    font-size: 1rem;
+}
+
+li .email {
+    color: #6b7b88;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+li p {
+    margin: 0 0 10px;
+    line-height: 1.5;
+}

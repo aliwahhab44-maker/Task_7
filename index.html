@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Comments CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Comments manager</h1>
+
+    <form id="comment-form">
+        <input id="name" placeholder="Name" required>
+        <input id="email" type="email" placeholder="Email" required>
+        <textarea id="body" placeholder="Comment body" required></textarea>
+        <div class="row">
+            <button id="submit-btn" type="submit">Add comment</button>
+            <button id="cancel-btn" type="button" class="secondary" hidden>Cancel edit</button>
+        </div>
+    </form>
+
+    <div id="status"></div>
+    <ul id="comments-list"></ul>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
